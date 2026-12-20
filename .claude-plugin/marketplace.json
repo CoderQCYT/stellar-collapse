@@ -1,0 +1,5 @@
+{
+  "name": "stellar-collapse",
+  "owner": { "name": "CoderQCYT" },
+  "plugins": [{ "name": "stellar-collapse", "source": "./" }]
+}
